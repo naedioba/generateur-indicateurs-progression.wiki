@@ -1,5 +1,6 @@
 **[Accueil · Home](Home)**
 
+
 **🇫🇷 Français**
 - [Présentation](FR-Presentation)
 - [Installation](FR-Installation)
@@ -12,14 +13,3 @@
 - [Dépannage](FR-Depannage)
 - [Licence et contacts](FR-Licence-et-contacts)
 
-**🇬🇧 English**
-- [Overview](EN-Overview)
-- [Installation](EN-Installation)
-- [Getting started](EN-Getting-started)
-- [Shape settings](EN-Shape-settings)
-- [Colors and text](EN-Colors-and-text)
-- [Presets](EN-Presets)
-- [File names](EN-File-names)
-- [Related tools](EN-Related-tools)
-- [Troubleshooting](EN-Troubleshooting)
-- [License and contacts](EN-License-and-contacts)
