@@ -1,6 +1,25 @@
-# Générateur d'indicateurs de progression · Progress Indicator Generator
+# Progress Indicator · GeneratorGénérateur d'indicateurs de progression
 
 ![Interface](images/interface_fr_cercle.png)
+
+## 🇬🇧 English
+
+**Progress Indicator Generator** creates from scratch a complete series of **101 images** (0 to 100%) of a progress **circle** or **bar**, with a live preview. Shape, colors, gradient, text, font and file names are adjustable; a preset close to the Creality Ender-3 V3 SE display is included. French and English interface.
+
+**[⬇ Download the latest version](https://github.com/naedioba/generateur-indicateurs-progression/releases)** — Windows program (.exe) or Python version.
+
+| To… | Read |
+| --- | --- |
+| Discover the program and see examples | [Overview](EN-Overview) |
+| Install the .exe or the Python version | [Installation](EN-Installation) |
+| Create your first series | [Getting started](EN-Getting-started) |
+| Set the shape of a circle or bar | [Shape settings](EN-Shape-settings) |
+| Choose colors, gradient, text, font | [Colors and text](EN-Colors-and-text) |
+| Use or save presets | [Presets](EN-Presets) |
+| Name the files (e.g. `2527_92x92.png`) | [File names](EN-File-names) |
+| Recolor the images and put them into the display | [Related tools](EN-Related-tools) |
+| Solve a problem | [Troubleshooting](EN-Troubleshooting) |
+| License (GNU GPL v3) and contacts | [License and contacts](EN-License-and-contacts) |
 
 ## 🇫🇷 Français
 
@@ -21,21 +40,4 @@ Le **Générateur d'indicateurs de progression** crée de zéro une série compl
 | Résoudre un problème | [Dépannage](FR-Depannage) |
 | Licence (GNU GPL v3) et contacts | [Licence et contacts](FR-Licence-et-contacts) |
 
-## 🇬🇧 English
 
-**Progress Indicator Generator** creates from scratch a complete series of **101 images** (0 to 100%) of a progress **circle** or **bar**, with a live preview. Shape, colors, gradient, text, font and file names are adjustable; a preset close to the Creality Ender-3 V3 SE display is included. French and English interface.
-
-**[⬇ Download the latest version](https://github.com/naedioba/generateur-indicateurs-progression/releases)** — Windows program (.exe) or Python version.
-
-| To… | Read |
-| --- | --- |
-| Discover the program and see examples | [Overview](EN-Overview) |
-| Install the .exe or the Python version | [Installation](EN-Installation) |
-| Create your first series | [Getting started](EN-Getting-started) |
-| Set the shape of a circle or bar | [Shape settings](EN-Shape-settings) |
-| Choose colors, gradient, text, font | [Colors and text](EN-Colors-and-text) |
-| Use or save presets | [Presets](EN-Presets) |
-| Name the files (e.g. `2527_92x92.png`) | [File names](EN-File-names) |
-| Recolor the images and put them into the display | [Related tools](EN-Related-tools) |
-| Solve a problem | [Troubleshooting](EN-Troubleshooting) |
-| License (GNU GPL v3) and contacts | [License and contacts](EN-License-and-contacts) |
