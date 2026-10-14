@@ -1,4 +1,4 @@
-# Progress Indicator · GeneratorGénérateur d'indicateurs de progression
+# Progress Indicator Generator · Générateur d'indicateurs de progression
 
 ![Interface](images/interface_fr_cercle.png)
 
